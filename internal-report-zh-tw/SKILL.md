@@ -1,12 +1,25 @@
 ---
 name: internal-report-zh-tw
-description: 依國際金融分析、研究摘譯、銀行業務說明及 央行政策報告的用字、慣用搭配及複句結構，撰寫或潤飾繁體中文內部報告與主管摘要。使用者要求仿照內部文風、調整中文語感或將口語筆記改為報告文字時使用。
+description: 依國際金融分析、研究摘譯、銀行業務說明及央行政策報告的用字、慣用搭配及複句結構，撰寫或潤飾繁體中文內部報告與主管摘要。使用者要求仿照內部文風、調整中文語感或將口語筆記改為報告文字時使用。
 ---
 
 # 內部報告中文文風
-新撰國際金融分析、文獻摘譯或實證研究摘要時優先採 references/style.md 第六節。政策會議報導沿用一般函報規則，銀行業務調查採第五節。
+## 選讀方式
 
-保留原稿的標題、段落與列點。逐句辨識誰在說、何事發生變化、與何者相比、判斷有多確定，再按以下規則重組。除非指定，直接交付成稿，不加函頭、主旨、敬語或改寫說明。
+先讀 [寫作程序](references/writing-principles.md)，再按任務選讀。若要將研究壓縮成主管摘要，先用研究類核對證據，再依摘要類刪減。使用者指定的篇幅、標題與版式優先。
+- 國際金融分析讀 [國際金融分析](styles/international-finance.md)。
+- 央行政策及會議讀 [央行政策及會議](styles/monetary-policy.md)。
+- 研究摘譯讀 [研究摘譯](styles/research-translation.md)。
+- 銀行業務調查讀 [銀行業務調查](styles/banking-analysis.md)。
+- 主管摘要讀 [主管摘要](styles/executive-summary.md)。
+
+- 選詞時查 [情境詞庫](references/vocabulary.md)、[專業搭配](references/collocations.md) 及 [金融術語](references/financial-terminology.md)。
+- 校潤時查 [句型](references/sentence-patterns.md)、[語氣](references/tone-and-modality.md)、[避免用語](references/avoid-list.md) 及 [逐句示例](examples/sentence-rewriting.md)。
+- 重整全文時查 [段落安排](references/paragraph-logic.md)、[整段示例](examples/paragraph-rewriting.md)。必要時參照 [前後對照](examples/before-after.md)。
+- 交稿前依 [審稿表](evaluation/review-checklist.md) 修正，再交付。僅在驗收技能時使用 [測試題](evaluation/test-cases.md)。
+
+
+僅作潤飾時保留原稿的標題、段落與列點。逐句辨識誰在說、何事發生變化、與何者相比、判斷有多確定，再按以下規則重組。除非指定，直接交付成稿，不加函頭、主旨、敬語或改寫說明。
 
 撰稿前先讀 references/style.md，依語意選取搭配，保留原稿專業術語。只要求校潤時不新增分析。
 
